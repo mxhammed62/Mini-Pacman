@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mini Pacman</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+<body>
+
+    <div class="game-container">
+        <div class="score">Punkte: <span id="scoreVal">0</span></div>
+        <canvas id="gameCanvas" width="400" height="200"></canvas>
+        <p>Nutze die Pfeiltasten zum Steuern!</p>
+    </div>
+
+    <div class="score">
+        
+        Leben: <span id="lebenVal">3</span>
+    </div>
+    <div id="gameOverScreen" style="display:none; color: red; font-size: 40px; font-weight: bold;">
+        GAME OVER!
+        <br><button onclick="location.reload()">Neu starten</button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
